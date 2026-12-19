@@ -1,2 +1,3 @@
 # apnacollege-demo
-this is my practice reop
+this is my practice repo
+Author - Aayush Mahalange
